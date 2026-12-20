@@ -39,6 +39,30 @@
     }
   },
   {
+    "name": "Nile",
+    "realName": "Elias",
+    "activeSince": "2023",
+    "equipment": "Xone 92, Xone 96, Pioneer DJM A9, alle Pioneer Player ab Nexus 2000",
+    "genres": ["Trance", "Techno", "Hardbounce", "Hardgroove"],
+    "influences": "240 km/h, Polyamor Berlin, Galactic Harmony, Onyx, Sachsentrance",
+    "highlights": "Alle Electric Dance Affair Events, Modular Festival, Singoldsand Festival, Techno mit Punsch, TechnoTram, RaveTrain",
+    "secretSkill": "Selbsternannter Kniffel und Minigolf Weltmeister",
+    "tracks": [
+      "Rave Injection",
+      "Fever",
+      "Basement Rumble",
+      "Hauptbahnhof (Remix)"
+    ],
+    "favSong": "Alphaville – Big in Japan",
+    "bio": "Melodisch, kraftvoll und voller Energie – Nile ist ein aufstrebender DJ, der mit seinem einzigartigen Mix aus Techno, Trance und Hardbounce die Tanzflächen erobert.",
+    "photo": "images/artists/nile.jpg",
+    "links": {
+      "soundcloud": "https://soundcloud.com/user-663551217",
+      "spotify": "https://open.spotify.com/intl-de/artist/3P8nkjxJdPJAE9Rleu7PZY",
+      "instagram": "https://www.instagram.com/nile_ofc/"
+    }
+  },
+  {
     "name": "Lobotomic",
     "realName": "Philip",
     "activeSince": "2012",
